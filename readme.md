@@ -1,4 +1,4 @@
-&lt;div dir=&quot;rtl&quot;&gt;
+
 
 # فارسی ساده برای تلگرام دسکتاپ (Simple Persian for Telegram Desktop)
 
@@ -36,4 +36,3 @@
 - در همین مخزن یک **Issue** جدید باز کنید و اسکرین‌شات یا متن انگلیسی آن بخش را بفرستید.
 - یا از طریق صفحه پروژه در [پلتفرم ترجمه تلگرام](https://www.google.com/search?q=https%3A%2F%2Ftranslations.telegram.org%2Ffarsi-sadeh%2F) پیشنهاد خود را ثبت کنید.
 
-&lt;/div&gt;
